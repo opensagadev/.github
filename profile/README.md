@@ -9,6 +9,7 @@
 - **[saga](https://github.com/opensagadev/saga)** - *LEGO® Star Wars: The Complete Saga* for Android, with experimental desktop and web builds. Work in progress.
 - **[lb1](https://github.com/opensagadev/lb1)** - *LEGO® Batman: The Videogame* for Windows. Every function matches the original.
 - **[lij1](https://github.com/opensagadev/lij1)** - *LEGO® Indiana Jones: The Original Adventures* for Windows. Work in progress.
+- **[lsw2](https://github.com/opensagadev/lsw2)** - *LEGO® Star Wars II: The Original Trilogy* for Windows. Work in progress.
 
 **Modern port**
 - **[saga64](https://github.com/opensagadev/saga64)** - a planned 64-bit portable version of *The Complete Saga*.
@@ -17,5 +18,6 @@
 - **[nudat](https://github.com/opensagadev/nudat)** - unpack, edit and repack the games' data archives.
 - **[nusave](https://github.com/opensagadev/nusave)** - view and edit *The Complete Saga* savegames.
 - **[decomp-tools](https://github.com/opensagadev/decomp-tools)** - the tools our decompilations share.
+- **[decomp-template-msvc](https://github.com/opensagadev/decomp-template-msvc)** - a template for new decompilations of Windows games built with Visual C++ 2003 or 2005.
 
 > **opensaga** is an independent educational and preservation project. Copyrighted game assets are not distributed. The original games remain the property of their owners.
