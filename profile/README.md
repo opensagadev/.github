@@ -7,6 +7,7 @@
 **Decompilations**
 - **[saga-pc](https://github.com/opensagadev/saga-pc)** - *LEGO® Star Wars: The Complete Saga* for Windows. Every function matches the original.
 - **[saga](https://github.com/opensagadev/saga)** - *LEGO® Star Wars: The Complete Saga* for Android, with experimental desktop and web builds. Work in progress.
+- **[lb1](https://github.com/opensagadev/lb1)** - *LEGO® Batman: The Videogame* for Windows. Every function matches the original.
 - **[lij1](https://github.com/opensagadev/lij1)** - *LEGO® Indiana Jones: The Original Adventures* for Windows. Work in progress.
 
 **Modern port**
