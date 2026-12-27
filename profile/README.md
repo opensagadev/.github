@@ -2,11 +2,19 @@
   <img src="https://raw.githubusercontent.com/opensagadev/.github/c777ab1865b20802d0e5047d1bab688459562283/logo.svg" alt="opensaga">
 </p>
 
-**opensaga** is an open source effort to preserve and modernize *LEGO® Star Wars: The Complete Saga*, and possibly other Traveller's Tales LEGO® games in the future.
+**opensaga** is an open source effort to preserve and modernize the LEGO® games by Traveller's Tales, starting with *LEGO® Star Wars: The Complete Saga*. We rebuild their source code so that it compiles to the same program as the original.
 
-Our projects include:
-- **[saga](https://github.com/opensagadev/saga)** - a work-in-progress matching decompilation of the Android x86 release of the game with experimental desktop and web builds.
-- **[saga-pc](https://github.com/opensagadev/saga-pc)** - a work-in-progress matching decompilation of the Windows PC release of the game
-- **[saga64](https://github.com/opensagadev/saga64)** - a planned modernized portable build of the game to be completed after a full matching decompilation is achieved.
+**Decompilations**
+- **[saga-pc](https://github.com/opensagadev/saga-pc)** - *LEGO® Star Wars: The Complete Saga* for Windows. Every function matches the original.
+- **[saga](https://github.com/opensagadev/saga)** - *LEGO® Star Wars: The Complete Saga* for Android, with experimental desktop and web builds. Work in progress.
+- **[lij1](https://github.com/opensagadev/lij1)** - *LEGO® Indiana Jones: The Original Adventures* for Windows. Work in progress.
 
-> **opensaga** is an independent educational and preservation project. Copyrighted game assets are not distributed. The original game remains the property of its owners.
+**Modern port**
+- **[saga64](https://github.com/opensagadev/saga64)** - a planned 64-bit portable version of *The Complete Saga*.
+
+**Tools**
+- **[nudat](https://github.com/opensagadev/nudat)** - unpack, edit and repack the games' data archives.
+- **[nusave](https://github.com/opensagadev/nusave)** - view and edit *The Complete Saga* savegames.
+- **[decomp-tools](https://github.com/opensagadev/decomp-tools)** - the tools our decompilations share.
+
+> **opensaga** is an independent educational and preservation project. Copyrighted game assets are not distributed. The original games remain the property of their owners.
