@@ -10,6 +10,7 @@
 - **[lb1](https://github.com/opensagadev/lb1)** - *LEGO® Batman: The Videogame* for Windows. Every function matches the original.
 - **[lij1](https://github.com/opensagadev/lij1)** - *LEGO® Indiana Jones: The Original Adventures* for Windows. Work in progress.
 - **[lsw2](https://github.com/opensagadev/lsw2)** - *LEGO® Star Wars II: The Original Trilogy* for Windows. Work in progress.
+- **[bionicle](https://github.com/opensagadev/bionicle)** - *BIONICLE® Heroes* for Windows. Work in progress.
 
 **Modern port**
 - **[saga64](https://github.com/opensagadev/saga64)** - a planned 64-bit portable version of *The Complete Saga*.
