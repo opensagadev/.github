@@ -18,14 +18,15 @@ Everyone brings their own copy of a game and puts it in `res/orig/`, which Git i
 
 ## A pull request in a decompilation
 
-1. `make setup` once per clone. It also installs the Git hooks; commit through them, without `--no-verify`.
-2. `make proof` before the commit. It formats, compares with the original, and brings `matching.json` and the numbers
-   in the README up to date.
+1. Set the repo up as its README says, with its Git hooks, and commit through them, without `--no-verify`.
+2. Run the repo's check before the commit. In the Visual C++ decompilations that is `make proof`, in saga the
+   pre-commit hook and the matching report. It formats, compares with the original, and brings `matching.json` and the
+   numbers in the README up to date.
 3. A function that matched must still match. A function that is close but not exact is welcome: it is recorded as
    such, and someone can finish it.
 4. Keep a pull request to one file or one subject. It is merged as one commit, so its title is the commit's subject.
-5. The check `build` must be green. It compiles the source and compares it with the hashes of the original, without
-   the game. A comment on the pull request lists the functions it gains and loses.
+5. The required checks must be green. They compile the source and compare it with what is recorded of the original,
+   without the game. A comment on the pull request lists the functions it gains and loses.
 
 ## The shared tools
 
